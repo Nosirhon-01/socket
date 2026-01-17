@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OUR CHAT📱📶</title>
+<style>
+body { font-family: Arial; background:#e5ddd5; margin:0; display:flex; flex-direction:column; height:100vh; }
+h2 { text-align:center; padding:10px; margin:0; background:#075e54; color:white; }
+#messages { flex:1; padding:10px; overflow-y:auto; display:flex; flex-direction:column; }
+.message { max-width:60%; padding:8px 12px; margin:5px 0; border-radius:12px; word-wrap:break-word; display:flex; align-items:center; }
+.mine { align-self:flex-start; }
+.other { align-self:flex-end; flex-direction:row-reverse; }
+.avatar { width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-right:8px; color:white; font-weight:bold; }
+#inputArea { display:flex; padding:10px; background:#f0f0f0; border-top:1px solid #ccc; }
+#input { flex:1; padding:8px; border-radius:20px; border:1px solid #ccc; outline:none; }
+#btn { padding:8px 16px; margin-left:8px; border:none; background:#075e54; color:white; border-radius:20px; cursor:pointer; }
+#btn:hover { background:#128c7e; }
+#typingIndicator { font-style:italic; font-size:0.9em; padding-left:10px; color:#555; }
+</style>
+</head>
+<body>
+
+<h2 id="text">Creative Chat</h2>
+<div id="messages"></div>
+<div id="typingIndicator"></div>
+
+<div id="inputArea">
+    <input type="text" id="input" placeholder="Xabar yoz">
+    <button id="btn">SEND</button>
+</div>
+
+<script src="http://localhost:4545/socket.io/socket.io.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
